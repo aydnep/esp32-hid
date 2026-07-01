@@ -2,14 +2,13 @@ menu "HID Example Configuration"
     config EXAMPLE_SSP_ENABLED
         bool "Secure Simple Pairing"
         depends on BT_CLASSIC_ENABLED
-        default y
+        default n
         help
-            This enables the Secure Simple Pairing. If disable this option,
-            Bluedroid will only support Legacy Pairing
+            This enables the Secure Simple Pairing.
 
     config EXAMPLE_LOCAL_DEVICE_NAME
         string "Local Device Name"
-        default "HID Mouse Example"
+        default "Outback Remote"
         help
-            Use this option to set local device name.
+            Local Bluetooth device name.
 endmenu
